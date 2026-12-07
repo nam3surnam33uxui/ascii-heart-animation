@@ -21,7 +21,7 @@ A stunning procedural ASCII art animation that creates a 3D beating heart from t
 
 ### 🎥 Demo
 
-Check out `heart_ascii.mp4` to see the full animation in action!
+Run the script to generate your own video and see the full animation in action!
 
 ### 🚀 Usage
 
@@ -108,7 +108,7 @@ Created using pure Python, numpy, OpenCV, and lots of ❤️
 
 ### 🎥 Демо
 
-Посмотрите `heart_ascii.mp4`, чтобы увидеть полную анимацию в действии!
+Запустите скрипт, чтобы сгенерировать своё видео и увидеть полную анимацию в действии!
 
 ### 🚀 Использование
 
